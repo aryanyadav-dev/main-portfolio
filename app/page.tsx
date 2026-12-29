@@ -796,7 +796,7 @@ export default function Home() {
                   Check out my detailed resume to see my full work history, skills, and accomplishments.
                 </p>
                 <a
-                  href="https://drive.google.com/file/d/19EY3hf6_gP_oCNI26Wy1m2sJfOWIMe-_/view"
+                  href="https://drive.google.com/file/d/1O-YwgwdCWCQafxubZf2h5RrA6UgAadKi/view"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 w-fit px-4 py-2 rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-black text-black dark:text-white hover:bg-gray-100 dark:hover:bg-gray-900 transition-colors font-medium text-xs uppercase tracking-wider"

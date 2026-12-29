@@ -118,7 +118,7 @@ AI & ML: Hugging Face, PyTorch, Pandas, OpenCV, scikit-learn, TensorFlow
 
 ## Recommendations by Clients
 
-Check out my [resume](https://drive.google.com/file/d/1f6TS98bvT_eIGNXipWzXyNI_vtRl38j5/view) for my full work history, skills, and accomplishments.
+Check out my [resume](https://drive.google.com/file/d/1O-YwgwdCWCQafxubZf2h5RrA6UgAadKi/view) for my full work history, skills, and accomplishments.
 
 ## Explainer Videos
 
