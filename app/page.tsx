@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { Github, Linkedin, Mail, Bot, User, QrCode, X, ArrowRight, ArrowUpRight, Music, Pause } from "lucide-react";
 import { FaXTwitter } from "react-icons/fa6";
-import { FaMedium } from "react-icons/fa";
+import { SiSubstack } from "react-icons/si";
 import { ExperienceItem } from "./components/ExperienceItem";
 import { GithubGraph } from "./components/GithubGraph";
 import { TechStack } from "./components/TechStack";
@@ -17,6 +17,39 @@ import { PomodoroTimer } from "./components/PomodoroTimer";
 import { ScrollReveal } from "./components/ScrollReveal";
 
 import { getMarkdownContent } from "./data/content";
+
+const substackPosts = [
+  {
+    title: "We Would Rather Seem Unbothered Than Be Chosen",
+    subtitle: "On the self-awareness paradox, and why knowing ourselves has not made us easier to know",
+    href: "https://aryanyadavwrites.substack.com/p/we-would-rather-seem-unbothered-than",
+    image: "https://substack-post-media.s3.amazonaws.com/public/images/af553cea-c358-4e8d-b518-5f3d16a06d92_1536x1024.png",
+  },
+  {
+    title: "What If the Big Bang Was Someone Else's Ending?",
+    subtitle: "The oldest light we know may carry more than the story of our own birth",
+    href: "https://aryanyadavwrites.substack.com/p/what-if-the-big-bang-was-someone",
+    image: "https://substack-post-media.s3.amazonaws.com/public/images/db2cf056-1d4b-42b8-b2c3-028811c04cbc_1536x1024.png",
+  },
+  {
+    title: "The Brain Would Rather Make Sense Than Be Right",
+    subtitle: "Every mind is a storyteller, and the most convincing story it tells is that it isn't one",
+    href: "https://aryanyadavwrites.substack.com/p/the-brain-would-rather-make-sense",
+    image: "https://substack-post-media.s3.amazonaws.com/public/images/f982cc11-e37e-42a4-be7f-3f4a88be447a_1536x1024.png",
+  },
+  {
+    title: "You Are Living a Story You Cannot Yet Understand",
+    subtitle: "The meaning of the present is written by a future you haven't lived",
+    href: "https://aryanyadavwrites.substack.com/p/you-are-living-a-story-you-cannot",
+    image: "https://substack-post-media.s3.amazonaws.com/public/images/f45ee9e8-dc0e-4e02-b244-346057461216_1536x1024.png",
+  },
+  {
+    title: "The Currency of Character",
+    subtitle: "What if the world ran on 'Reputation' instead of Money?",
+    href: "https://aryanyadavwrites.substack.com/p/the-currency-of-character",
+    image: "https://substack-post-media.s3.amazonaws.com/public/images/d8f71ef6-09fc-4284-9b9d-10feb3b20fd3_1402x1122.png",
+  },
+];
 
 
 export default function Home() {
@@ -434,7 +467,7 @@ export default function Home() {
 
             <div className="w-full space-y-4 text-left text-base leading-relaxed text-gray-600 dark:text-gray-400 sm:text-lg md:text-xl">
               <p>
-                a full-stack developer and <a href="https://en.wikipedia.org/wiki/Product_design" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-black dark:hover:text-white transition-colors">product builder</a> with deep experience across engineering, product strategy, and user-centric design.
+                a full-stack developer and <a href="https://en.wikipedia.org/wiki/Product_design" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-black dark:hover:text-white transition-colors">Product Builder</a> with deep experience across engineering, product strategy, and user-centric design.
               </p>
               <p>
                 a <a href="https://en.wikipedia.org/wiki/Polymath" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-black dark:hover:text-white transition-colors">polymath</a> who bridges technical architecture with business outcomes to create impactful, scalable solutions.
@@ -453,21 +486,21 @@ export default function Home() {
                       Open To
                     </div>
                     <span className="text-xs font-semibold text-black dark:text-white">
-                      Remote / Hybrid
+                      Remote / Hybrid / Onsite
                     </span>
                   </div>
 
                   <div>
                     <h3 className="text-lg font-semibold text-black dark:text-white">
-                      Open to product and AI roles with ownership
+                      Open to Product, AI, and VC analyst roles with ownership
                     </h3>
                     <p className="mt-2 max-w-2xl text-sm text-gray-500 dark:text-gray-400">
-                      Looking for teams where I can shape roadmap, ship fast, and own outcomes from discovery to launch.
+                      Looking for opportunities where I can turn insight into action, contribute across strategy and execution, and take ownership from research and discovery through measurable outcomes.
                     </p>
                   </div>
 
                   <div className="flex flex-wrap gap-1.5">
-                    {["Associate Product Manager", "Business Analyst", "Associate Consultant", "Product Manager"].map((role) => (
+                    {["Associate Product Manager", "Business Analyst", "Associate Consultant", "Product Manager", "Research Analyst"].map((role) => (
                       <div
                         key={role}
                         className="inline-flex w-fit rounded-lg border border-gray-200 bg-white px-2.5 py-2 dark:border-zinc-800 dark:bg-zinc-950"
@@ -791,7 +824,7 @@ export default function Home() {
                     alt="Claude Code for Jira and Confluence video thumbnail"
                     fill
                     sizes="(max-width: 640px) 100vw, 42vw"
-                    className="object-cover grayscale transition duration-500 ease-out group-hover:grayscale-0 group-hover:saturate-125"
+                    className="object-cover transition-transform duration-500 ease-out group-hover:scale-[1.02]"
                   />
                 </div>
                 <div className="flex flex-1 flex-col justify-center gap-4 p-6 sm:gap-5 sm:px-8 sm:py-6">
@@ -814,15 +847,64 @@ export default function Home() {
               <p className="w-full text-lg leading-relaxed text-gray-600 dark:text-gray-400">
                 I host my thoughts on{" "}
                 <a
-                  href="https://medium.com/@aryanyadavblogs"
+                  href="https://substack.com/@aryanyadavwrites"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1 text-black dark:text-white underline underline-offset-4 transition-colors hover:text-gray-600 dark:hover:text-gray-300"
                 >
-                  Medium
+                  Substack
                 </a>{" "}
-                rather than building a custom site. Instead of overengineering, I sidestep reinventing the wheel to channel my energy into blending sharp takes on AI systems, product strategy, and technical architecture with bold dives into filmmaking craft, music composition, and production.
+                where I explore questions in cosmology, cognitive science, and philosophy, from the origins of the universe to the mechanisms of perception and the nature of conscious experience. My essays connect scientific ideas with philosophical inquiry, examining how we understand the universe and our place within it.
               </p>
+              <div className="mt-8 rounded-2xl border border-gray-200 p-4 dark:border-zinc-800 sm:p-6">
+                <a href="https://substack.com/@aryanyadavwrites" target="_blank" rel="noopener noreferrer" className="mb-6 flex items-start gap-4">
+                  <SiSubstack className="mt-1 h-8 w-8 shrink-0 text-[#ff6719]" aria-hidden="true" />
+                  <div>
+                    <h3 className="flex items-center gap-2 text-lg font-semibold text-black dark:text-white">Aryan Yadav on Substack <ArrowUpRight className="h-4 w-4 text-gray-400" /></h3>
+                    <p className="mt-1 text-sm text-gray-500 dark:text-gray-400">Essays on cosmology, cognitive science, and philosophy.</p>
+                  </div>
+                </a>
+              <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
+                {substackPosts.map((post) => (
+                  <a
+                    key={post.href}
+                    href={post.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group overflow-hidden rounded-xl border border-gray-200 bg-white transition-all duration-300 hover:shadow-sm dark:border-zinc-800 dark:bg-black"
+                  >
+                    <div className="relative aspect-video overflow-hidden bg-gray-100 dark:bg-zinc-900">
+                      <Image
+                        src={post.image}
+                        alt={post.title}
+                        fill
+                        sizes="(max-width: 640px) 100vw, 210px"
+                        className="object-cover transition-transform duration-500 group-hover:scale-[1.02]"
+                      />
+                    </div>
+                    <div className="space-y-1 p-3">
+                      <h3 className="text-sm font-medium leading-snug text-gray-800 dark:text-gray-100">
+                        {post.title}
+                      </h3>
+                      <p className="text-xs leading-relaxed text-gray-500 dark:text-gray-400">
+                        {post.subtitle}
+                      </p>
+                    </div>
+                  </a>
+                ))}
+                <a
+                  href="https://substack.com/@aryanyadavwrites"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex min-h-32 items-center justify-center rounded-xl border border-gray-200 bg-gray-50 p-6 text-center transition-all duration-300 hover:bg-gray-100 dark:border-zinc-800 dark:bg-zinc-950 dark:hover:bg-zinc-900"
+                >
+                  <span className="inline-flex items-center gap-2 text-base font-semibold text-gray-700 dark:text-gray-200">
+                    Visit Substack
+                    <ArrowUpRight className="h-4 w-4" />
+                  </span>
+                </a>
+              </div>
+              </div>
             </ScrollReveal>
 
             {/* Library Section */}
@@ -843,7 +925,7 @@ export default function Home() {
                     { title: "Zero to One", author: "Peter Thiel" },
                     { title: "The Almanack of Naval Ravikant", author: "Eric Jorgenson" },
                     { title: "Project Hail Mary", author: "Andy Weir" },
-                    { title: "Limitless", author: "Jim Kwik" }
+                    { title: "Notes from Underground", author: "Fyodor Dostoevsky" }
                   ].map((book) => (
                     <div key={book.title} className="group flex flex-col gap-1 transition-all">
                       <span className="text-sm font-medium text-black dark:text-white group-hover:underline underline-offset-4 decoration-gray-200 dark:decoration-gray-800 transition-all">
@@ -975,12 +1057,12 @@ export default function Home() {
           <FaXTwitter className="h-5 w-5" />
         </a>
         <a
-          href="https://medium.com/@aryanyadavblogs"
+          href="https://substack.com/@aryanyadavwrites"
           target="_blank"
           rel="noopener noreferrer"
           className="text-gray-500 dark:text-gray-300 hover:text-black dark:hover:text-white transition-colors hover:scale-110"
         >
-          <FaMedium className="h-5 w-5" />
+          <SiSubstack className="h-5 w-5" />
         </a>
         <a
           href="mailto:aryanayadav.works@gmail.com"

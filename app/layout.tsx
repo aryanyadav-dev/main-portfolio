@@ -84,7 +84,7 @@ export default function RootLayout({
               "sameAs": [
                 "https://www.linkedin.com/in/-aryanyadav/",
                 "https://github.com/aryanyadav-dev",
-                "https://medium.com/@aryanyadavblogs"
+                "https://substack.com/@aryanyadavwrites"
               ],
               "jobTitle": "Full Stack Developer & Product Builder",
               "knowsAbout": ["Web Development", "Artificial Intelligence", "React", "Next.js", "Product Management"],

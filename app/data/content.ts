@@ -3,20 +3,20 @@ engineer - screenwriter • ${time || "00:00:00"} IST
 
 ## About
 
-A full-stack developer and [product builder](https://en.wikipedia.org/wiki/Product_design) with deep experience across engineering, product strategy, and user-centric design.
+A full-stack developer and [Product Builder](https://en.wikipedia.org/wiki/Product_design) with deep experience across engineering, product strategy, and user-centric design.
 
 A [polymath](https://en.wikipedia.org/wiki/Polymath) who bridges technical architecture with business outcomes to create impactful, scalable solutions.
 
 ## Experience
 
 ### Open To
-**Remote / Hybrid**
+**Remote / Hybrid / Onsite**
 
-Open to product and AI roles with ownership.
+Open to Product, AI, and VC analyst roles with ownership.
 
-Looking for teams where I can shape roadmap, ship fast, and own outcomes from discovery to launch.
+Looking for opportunities where I can turn insight into action, contribute across strategy and execution, and take ownership from research and discovery through measurable outcomes.
 
-Roles: Associate Product Manager, Business Analyst, Associate Consultant, Product Manager
+Roles: Associate Product Manager, Business Analyst, Associate Consultant, Product Manager, Research Analyst
 
 ## Projects
 
@@ -125,7 +125,14 @@ Check out my [resume](https://drive.google.com/file/d/1f6TS98bvT_eIGNXipWzXyNI_v
 
 ## Writings & Blogs
 
-I host my thoughts on [Medium](https://medium.com/@aryanyadavblogs) rather than building a custom site. Instead of overengineering, I sidestep reinventing the wheel to channel my energy into blending sharp takes on AI systems, product strategy, and technical architecture with bold dives into filmmaking craft, screenwriting, and production.
+I write on [Substack](https://substack.com/@aryanyadavwrites) about cosmology, cognitive science, and philosophy, exploring the origins of the universe, the mechanisms of perception, and the nature of conscious experience. My essays connect scientific ideas with philosophical inquiry, examining how we understand the universe and our place within it.
+
+### Recent Essays
+- [We Would Rather Seem Unbothered Than Be Chosen](https://aryanyadavwrites.substack.com/p/we-would-rather-seem-unbothered-than) — On the self-awareness paradox, and why knowing ourselves has not made us easier to know
+- [What If the Big Bang Was Someone Else's Ending?](https://aryanyadavwrites.substack.com/p/what-if-the-big-bang-was-someone) — The oldest light we know may carry more than the story of our own birth
+- [The Brain Would Rather Make Sense Than Be Right](https://aryanyadavwrites.substack.com/p/the-brain-would-rather-make-sense) — Every mind is a storyteller, and the most convincing story it tells is that it isn't one
+- [You Are Living a Story You Cannot Yet Understand](https://aryanyadavwrites.substack.com/p/you-are-living-a-story-you-cannot) — The meaning of the present is written by a future you haven't lived
+- [The Currency of Character](https://aryanyadavwrites.substack.com/p/the-currency-of-character) — What if the world ran on 'Reputation' instead of Money?
 
 ## Library
 
@@ -135,7 +142,7 @@ I host my thoughts on [Medium](https://medium.com/@aryanyadavblogs) rather than 
 - **Zero to One** by Peter Thiel
 - **The Almanack of Naval Ravikant** by Eric Jorgenson
 - **Project Hail Mary** by Andy Weir
-- **Limitless** by Jim Kwik
+- **Notes from Underground** by Fyodor Dostoevsky
 
 *and many more, these are just one of my best reads
 
